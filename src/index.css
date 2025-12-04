@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply font-body bg-genr-darkBlue text-genr-lightGrey antialiased;
+  }
+}
+
+@layer components {
+  .nav-link {
+    @apply text-sm font-medium text-genr-lightGrey/80 hover:text-white transition-colors;
+  }
+
+  .pill {
+    @apply inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-medium uppercase tracking-wide text-genr-lightGrey/80;
+  }
+
+  .section-card {
+    @apply rounded-3xl border border-white/5 bg-gradient-to-br from-genr-darkBlue/80 via-genr-darkAzure/40 to-black/60 p-6 shadow-soft-card;
+  }
+
+  .section-heading {
+    @apply text-sm font-semibold uppercase tracking-[0.18em] text-genr-lightGrey/70;
+  }
+
+  .section-title {
+    @apply mt-2 text-3xl md:text-4xl font-heading font-semibold text-white;
+  }
+
+  .primary-btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-genr-oliveYellow px-5 py-2.5 text-sm font-semibold text-genr-darkBlue shadow-soft-card transition hover:bg-yellow-300;
+  }
+
+  .secondary-btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-white/20 bg-white/5 px-5 py-2.5 text-sm font-semibold text-genr-lightGrey/90 hover:bg-white/10;
+  }
+
+  .dot-grid {
+    background-image: radial-gradient(circle at 1px 1px, rgba(248, 212, 7, 0.25) 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+}
