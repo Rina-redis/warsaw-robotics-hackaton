@@ -98,15 +98,15 @@ const sponsorPackages = [
 // Placeholder structure – extend with real data once sponsors are confirmed.
 const coreSponsors = [
   {
-    name: 'GenR',
+    name: 'Lute',
     role: 'Host',
-    contribution: 'Generation Robotics – initiative behind the Warsaw Robotics Hackathon.',
-  },
-  {
-    name: 'Luma',
-    role: 'Co-organizer',
     contribution: 'Co-organizing partner in Warsaw and key supporter of the hackathon.',
     highlight: true,
+  },
+  {
+    name: 'GenR',
+    role: 'Co-Organizer',
+    contribution: 'Generation Robotics – initiative behind the Warsaw Robotics Hackathon.',
   },
 ]
 
@@ -170,8 +170,8 @@ function Header({ page, setPage }) {
             Warsaw Robotics Hackathon
           </p>
           <p className="text-[0.72rem] uppercase tracking-[0.16em] text-genr-lightGrey/60">
-            Hosted by GenR &amp; Luma
-          </p>
+            Hosted by Lute &amp; GenR
+         </p>
         </div>
       </button>
 
@@ -247,7 +247,7 @@ function HeroSection() {
             Warsaw Robotics Hackathon
           </h1>
           <p className="mt-4 max-w-xl text-sm text-genr-lightGrey/85 md:text-base">
-            A three-day robotics hackathon in Warsaw hosted by GenR and Luma. Teams work with industrial
+            A three-day robotics hackathon in Warsaw hosted by GenR and Lute. Teams work with industrial
             robotic systems and camera modules to tackle real-world tasks and challenges provided by
             sponsoring companies.
           </p>
@@ -301,11 +301,10 @@ function HeroSection() {
 
           <div className="rounded-2xl border border-genr-oliveYellow/50 bg-genr-oliveYellow/10 p-3 text-xs text-genr-lightGrey/90">
             <p className="text-[0.72rem] uppercase tracking-[0.16em] text-genr-oliveYellow">
-              Co-organized with Luma
+              Co-organized with GenR
             </p>
             <p className="mt-1">
-              Luma is the main co-organizing partner in Warsaw and plays a key role in making the Warsaw
-              Robotics Hackathon possible.
+              GenR is the main co-organizing partner and plays a key role in making the Warsaw Robotics Hackathon possible.
             </p>
           </div>
         </div>
@@ -429,11 +428,11 @@ function MainSponsorsSection() {
           </p>
           <div className="mt-3 flex items-center gap-3">
             <div className="flex h-10 w-28 items-center justify-center rounded-xl border border-dashed border-genr-oliveYellow/70 bg-black/60 text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-genr-lightGrey/90">
-              Luma
+              GenR
             </div>
           </div>
           <p className="mt-3 text-[0.75rem]">
-            Luma is the main co-organizing partner in Warsaw and plays a central role in making the Warsaw
+            GenR is the main co-organizing partner and plays a central role in making the Warsaw
             Robotics Hackathon possible.
           </p>
         </div>
@@ -714,7 +713,7 @@ function Footer() {
     <footer className="mt-16 border-t border-white/10 pt-6 text-[0.75rem] text-genr-lightGrey/70">
       <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
         <p>
-          © {new Date().getFullYear()} GenR &amp; Luma – Warsaw Robotics Hackathon. All rights reserved.
+          © {new Date().getFullYear()} Lute &amp; GenR – Warsaw Robotics Hackathon. All rights reserved.
         </p>
         <div className="flex flex-wrap items-center gap-3">
           <a href="mailto:outreach@robotum.info" className="underline-offset-2 hover:underline">
